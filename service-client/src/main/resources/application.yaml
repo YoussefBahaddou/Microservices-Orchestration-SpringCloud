@@ -1,0 +1,17 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: SERVICE-CLIENT
+  datasource:
+    url: jdbc:mysql://localhost:3307/clientservicedb?createDatabaseIfNotExist=true
+    username: root
+    password: ""
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka/
